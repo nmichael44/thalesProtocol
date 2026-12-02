@@ -46,11 +46,6 @@ list RoleIdListEO {
     member: RoleId
 }
 
-@vector
-list UserSessionList {
-    member: UserSession
-}
-
 structure RoleInDb {
     @required
     roleId: RoleId
@@ -149,12 +144,4 @@ structure User {
 
     @required
     creatingUserId: UserId
-}
-
-structure UserSession {
-    @required
-    userId: UserId
-
-    @required
-    lastAccess: JavaInstant
 }
