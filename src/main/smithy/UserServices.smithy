@@ -16,7 +16,6 @@ service UserServices {
                  FetchAllUsersAssociatedWithRoles
                  ResetMyPassword
                  CheckResetUserPasswordToken
-                 FetchAllLiveSessions
                  SetMustResetUserPassword
                  FetchUserRoleIds
                  UpdateUserRolesById]
@@ -132,17 +131,6 @@ operation CheckResetUserPasswordToken {
 structure CheckResetUserPasswordTokenInput {
     @required
     token: ResetPasswordToken
-}
-
-@http(method: "POST", uri: "/api/fetchAllLiveSessions", code: 200)
-operation FetchAllLiveSessions {
-    output: FetchAllLiveSessionsOutput
-    errors: [UserIsUnAuthenticated, UserForbiddenFromCallingEntryPoint]
-}
-
-structure FetchAllLiveSessionsOutput {
-    @required
-    userSessions: UserSessionList
 }
 
 @http(method: "POST", uri: "/api/setMustResetUserPassword", code: 200)
