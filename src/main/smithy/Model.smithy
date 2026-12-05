@@ -128,20 +128,11 @@ structure User {
     phone: String
 
     @required
-    creationTime: JavaInstant
-
-    @required
     password: UserPassword
 
     @required
     mustResetPassword: Boolean
 
     @required
-    userPasswordUpdateTime: JavaInstant
-
-    @required
     enabled: Boolean
-
-    @required
-    creatingUserId: UserId
 }
