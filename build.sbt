@@ -1,10 +1,10 @@
 import smithy4s.codegen.Smithy4sCodegenPlugin
 
-val scalaVer = "3.8.3"
+val scalaVer = "3.9.0"
 
 val catsVersion = "2.13.0"
 
-val alloyCoreVersion = "0.3.38"
+val alloyCoreVersion = "0.3.41"
 
 ThisBuild / organization := "com.neo"
 ThisBuild / version := "0.1.0-SNAPSHOT"
